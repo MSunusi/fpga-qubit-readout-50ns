@@ -99,15 +99,7 @@ The saved outputs are in [`notebooks/qubit_readout.ipynb`](notebooks/qubit_reado
 - The 8× averaging is counted as preprocessing. A real system would still need hardware for it.
 - The data comes from one qubit, and we trained only two or three seeds per design.
 
-## Team
-
-Capstone project for the AIMS *Edge ML for Science* course.
-
-- **Sunusi Muhammad**: readout physics, reference papers, model design
-- **Theodore Omeche**: model design, training and quantization, evaluation, cost model, synthesis rounds, notebook
-- **Alimi Gankou**: FPGA budget and design limits, model design
-- **Paul Loukouma**: predictions against synthesis, limitations and future work, model design
-
+ 
 ## References
 
 - G. Di Guglielmo et al., *End-to-end workflow for machine learning-based qubit readout with QICK and hls4ml*, [arXiv:2501.14663](https://arxiv.org/abs/2501.14663) (2025)
